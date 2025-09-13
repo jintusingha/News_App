@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="spacing_4dp">4dp</dimen>
+    <dimen name="spacing_8dp">8dp</dimen>
+    <dimen name="spacing_12dp">12dp</dimen>
+    <dimen name="spacing_16dp">16dp</dimen>
+    <dimen name="spacing_20dp">20dp</dimen>
+    <dimen name="spacing_24dp">24dp</dimen>
+
+
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="image_corner_radius">8dp</dimen>
+    <dimen name="article_image_height">200dp</dimen>
+    <dimen name="loading_indicator_size">48dp</dimen>
+
+
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_error_icon">48sp</dimen>
+    <dimen name="text_line_height">20sp</dimen>
+</resources>
